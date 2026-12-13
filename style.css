@@ -13,3 +13,14 @@ body{background:var(--bg);color:var(--ink);transition:background .35s,color .35s
 .card{animation:rise .55s ease both}.card:hover{transform:translateY(-5px);box-shadow:0 20px 44px #1c5a3818}.btn{transition:transform .2s,filter .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04);box-shadow:0 8px 18px #16865325}.eyebrow{animation:fadeIn .7s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@keyframes floatIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}@keyframes emblemFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(-4deg)}}@keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Brand and student motivation */
+.brand small{letter-spacing:.35px;font-size:10px}
+.logo{object-fit:contain;padding:3px}
+.motivation{display:flex;align-items:center;gap:16px;margin:4px auto 20px;padding:20px 24px;border:1px solid #bfe8cf;border-radius:20px;background:linear-gradient(110deg,#e5f8ec,#f8fff9);color:#145c39;box-shadow:0 14px 34px #16865312;animation:rise .7s ease both}
+.motivation-mark{width:48px;height:48px;flex:0 0 48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#36c783,#087448);color:white;font-size:27px}
+.motivation strong{font-size:clamp(16px,2.5vw,21px);font-weight:900}
+.motivation p{margin:5px 0 0;color:#547563;font-size:12px;line-height:1.9}
+:root[data-theme="dark"] .motivation{background:linear-gradient(110deg,#163b29,#14251b);border-color:#2c5d40;color:#baf0cf}
+:root[data-theme="dark"] .motivation p{color:#a3c7b0}
+@media(max-width:540px){.motivation{align-items:flex-start;padding:16px}.motivation-mark{width:40px;height:40px;flex-basis:40px}}
