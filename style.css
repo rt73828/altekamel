@@ -30,3 +30,4 @@ body{background:var(--bg);color:var(--ink);transition:background .35s,color .35s
 .avatar-editor label{cursor:pointer}
 #student-rows small{color:var(--muted);font-size:10px}
 #student-rows td{vertical-align:middle}
+.guardian-code-card{margin:16px 0;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}.guardian-code-card strong{display:inline-block;direction:ltr;letter-spacing:3px;color:var(--g);font-size:24px;margin:6px 12px 6px 0}
