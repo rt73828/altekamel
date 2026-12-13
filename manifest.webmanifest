@@ -1,1 +1,19 @@
-{"name":"منصة التكامل التعليمية","short_name":"التكامل","lang":"ar","dir":"rtl","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f6fbf7","theme_color":"#168653","icons":[]}
+{
+  "name": "منصة التكامل التعليمية",
+  "short_name": "التكامل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6fbf7",
+  "theme_color": "#168653",
+  "icons": [
+    {
+      "src": "./logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
