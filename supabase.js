@@ -1,0 +1,1 @@
+const SUPABASE_URL='https://rbxoonykctttmfihdfau.supabase.co';const SUPABASE_PUBLISHABLE_KEY='sb_publishable_AW7woz56ZewXtqO4aGuaLg_tgNfQyss';window.sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
