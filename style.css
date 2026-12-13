@@ -24,3 +24,9 @@ body{background:var(--bg);color:var(--ink);transition:background .35s,color .35s
 :root[data-theme="dark"] .motivation{background:linear-gradient(110deg,#163b29,#14251b);border-color:#2c5d40;color:#baf0cf}
 :root[data-theme="dark"] .motivation p{color:#a3c7b0}
 @media(max-width:540px){.motivation{align-items:flex-start;padding:16px}.motivation-mark{width:40px;height:40px;flex-basis:40px}}
+
+.avatar-editor{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin:14px 0 22px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.avatar-editor img{width:82px;height:82px;object-fit:cover;border-radius:50%;border:3px solid var(--mint);background:#fff}
+.avatar-editor label{cursor:pointer}
+#student-rows small{color:var(--muted);font-size:10px}
+#student-rows td{vertical-align:middle}
