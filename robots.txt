@@ -1,3 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /admin.html
+Disallow: /student-dashboard.html
+Disallow: /teacher-dashboard.html
+Disallow: /guardian-dashboard.html
+Disallow: /profile.html
+Disallow: /notifications.html
+Disallow: /support.html
 Sitemap: https://rt73828.github.io/altekamel/sitemap.xml
