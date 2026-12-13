@@ -7,7 +7,7 @@
     if(!section || location.pathname.endsWith('admin.html')===false || byId('admin-quick-links')) return;
     const intro=section.querySelector('.welcome');
     const tools=document.createElement('nav');
-    tools.id='admin-quick-links'; tools.className='page-tools';
+    tools.id='admin-anchor-nav'; tools.className='page-tools';
     tools.setAttribute('aria-label','اختصارات لوحة التحكم');
     tools.innerHTML='<a href="#admin-students">إدارة الطلاب</a><a href="#admin-requests">الاشتراكات</a><a href="#admin-plans">الباقات</a><a href="#admin-content">المحتوى</a><a href="student-dashboard.html">معاينة المنصة</a>';
     if(intro) intro.insertAdjacentElement('afterend',tools); else section.prepend(tools);
