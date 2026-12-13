@@ -1,3 +1,11 @@
-منصة التكامل التعليمية — نسخة الواجهة الأولية
-الملفات: index.html (واجهة عربية متجاوبة)، manifest.webmanifest وsw.js (أساس PWA)، robots.txt وsitemap.xml (SEO مبدئي).
-مهم: هذه نسخة واجهة أولية وليست تطبيقًا منشورًا أو متصلًا بالمصادقة وقاعدة البيانات. استبدل YOUR-DOMAIN.example بالنطاق الحقيقي وأكمل ربط Supabase ومراجعة RLS قبل استقبال بيانات الطلاب. لا تضع service_role key في المتصفح.
+منصة التكامل التعليمية - صفحات منفصلة
+index.html الرئيسية
+login.html تسجيل الدخول
+register.html إنشاء حساب
+admin.html لوحة الأدمن
+student-dashboard.html لوحة الطالب
+guardian-dashboard.html لوحة ولي الأمر
+profile.html الملف الشخصي
+plans.html الباقات
+
+هذه نسخة واجهة تجريبية. تسجيل الدخول محلي عبر localStorage ولا توجد مصادقة أو صلاحيات أو قاعدة بيانات أو دفع حقيقي. يلزم ربط Supabase Auth وRLS وStorage قبل الاستخدام الفعلي. استبدل YOUR-DOMAIN.example في sitemap وrobots بعد تحديد النطاق.
