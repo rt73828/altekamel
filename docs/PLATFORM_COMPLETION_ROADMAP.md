@@ -5,8 +5,8 @@ This plan tracks the work required to turn the existing static Arabic RTL portal
 ## Phase 1 — Ownership and security baseline
 - [x] Verify the configured owner account has the `owner` role.
 - [x] Verify the Supabase project and GitHub repository currently connected to this portal.
-- [ ] Protect the owner identity from admin-level modification (migration in this branch).
-- [ ] Fix exam grading so students cannot submit their own score or total points.
+- [x] Stage owner identity protection migration (non-production verification pending).
+- [x] Add the server-side exam grading migration and student exam player (migration staged; non-production verification pending).
 - [ ] Make lesson completion server-verified rather than client-editable.
 - [ ] Enable leaked-password protection and review callable SECURITY DEFINER functions.
 - [ ] Add role-based authorization tests for owner, admin, staff, student, and guardian.
@@ -38,3 +38,17 @@ This plan tracks the work required to turn the existing static Arabic RTL portal
 
 ## Known baseline risks
 The existing audit found client-submitted exam grades, client-editable lesson completion, broad teacher data access, support tickets without threaded replies, and notifications without campaign dispatch. Supabase also reports leaked-password protection disabled and several RLS/function/performance advisories. These are tracked above rather than being hidden by cosmetic UI changes.
+
+
+## 18 December 2026 — current implementation batch
+- [x] Student exam interface: published exam list, question rendering, countdown, local draft recovery, and RPC-only submission.
+- [x] Private subscription receipt upload flow staged against a new private Storage bucket migration; student-folder isolation and owner/admin read access are defined.
+- [x] Admin subscription review now displays a short-lived signed receipt link.
+- [x] Avatar picker now matches the existing JPEG/PNG/WEBP bucket allowlist.
+- [x] PWA cache version bumped to refresh installed clients.
+- [ ] Apply and test the owner, exam, and receipt migrations on a non-production Supabase branch before production rollout.
+- [ ] Build subscription entitlements and enforce private video access after approval; approval status alone must not be treated as an entitlement.
+- [ ] Replace client-editable lesson completion with a verified server-side progress workflow.
+- [ ] Add lesson player, resume position, and signed URLs for private learning assets.
+- [ ] Add support-ticket replies, notification campaigns, teacher assignment scoping, and owner audit trail.
+- [ ] Run browser tests across student, guardian, teacher, admin, and owner accounts, including iOS install/update checks.
